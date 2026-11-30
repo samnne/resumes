@@ -71,7 +71,7 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[label=$\bullet$, itemsep=1.20pt, topsep=0pt, parsep=0pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[label=$\bullet$, itemsep=0.00pt, topsep=0pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 %-------------------------------------------
@@ -132,19 +132,22 @@
 \resumeSubHeadingListStart
 \resumeProjectHeading{\href{https://github.com/samnne/u-eyes}{\textbf{uEyes}} $|$ \emph{React, TypeScript, FastAPI, Firebase, Google Cloud Platform, Docker}}{}
 \resumeItemListStart
-  \resumeItem{Containerized a \textbf{FastAPI} backend with \textbf{Docker} and deployed it to \textbf{Google Cloud Platform} for a real-time computer vision application.}
-  \resumeItem{Connected \textbf{React} clients through \textbf{WebSockets} and \textbf{Firebase}; used the \textbf{Gemini API} and short context windows to deliver environment descriptions with audio in 	extbf{500 ms}.}
+  \resumeItem{Containerized a \textbf{FastAPI} backend with \textbf{Docker} and deployed it to \textbf{Google Cloud Platform} for a real-time computer vision application}
+  \resumeItem{Connected \textbf{React} clients through \textbf{WebSockets} and \textbf{Firebase}; used the \textbf{Gemini API} and short context windows to deliver environment descriptions with audio in 	extbf{500 ms}}
 \resumeItemListEnd
 \resumeProjectHeading{\href{https://github.com/samnne/utransit}{\textbf{uTransit}} $|$ \emph{Go, React Native, React, Data Handling, Protobuf, REST API}}{}
 \resumeItemListStart
-  \resumeItem{Built a Go service to decode BC Transit's GTFS Realtime Protobuf feed into live vehicle positions and trip updates for a React Native app.}
-  \resumeItem{Reduced API latency from \textbf{650 ms} to \textbf{45 ms} with in-memory caching and indexed lookups; recorded \textbf{p99} $$<$$ \textbf{320 ms} with 1000 simulated users over 5 minutes in Locust.}
-  \resumeItem{Batched and memoized mobile network calls to improve round-trip response time by 25\%.}
+  \resumeItem{Engineered a real-time data parser service in \textbf{Go} that consumes and fetches \textbf{BC Transit's GTFS Realtime} feed, decoding \textbf{Protobuf} messages into live vehicle positions and trip updates displayed in uTransit}
+  \resumeItem{Load-Tested with \textbf{Locust}, holding a $\textbf{p99} < \textbf{320 ms}$ with 1000 simulated users over 5 minutes}
+  \resumeItem{Reduced \textbf{API} latency from \textbf{650 ms} to \textbf{45 ms} by implementing an in-memory cache and indexing expensive calls}
+  \resumeItem{Designed and developed a mobile-first frontend in \textbf{React Native}, batching and memoizing network calls, improving round-trip response time by \textbf{25\%}}
 \resumeItemListEnd
 \resumeProjectHeading{\href{https://github.com/samnne/morph-ai}{\textbf{Morph}} $|$ \emph{Python, Textual, asyncio, MCP, OpenAI API}}{}
 \resumeItemListStart
-  \resumeItem{Integrated \textbf{MCP} servers over stdio with startup tool discovery and routing alongside local filesystem and command tools (8 tools total).}
-  \resumeItem{Applied executable allowlisting, path-traversal rejection, 30-second command timeouts, and output truncation; added runtime workspace switching.}
+  \resumeItem{Built a terminal-based AI agent harness in \textbf{Python} with a \textbf{Textual} \textbf{TUI}, running agent requests and an agentic tool-calling loop over the \textbf{OpenAI Responses \textbf{API}}, formatting Markdown responses in a conversation view}
+  \resumeItem{Integrated \textbf{Model Context Protocol (\textbf{MCP})} servers over stdio, discovering external tools at startup and routing model tool calls alongside 5 local filesystem and command tools (8 tools total)}
+  \resumeItem{Added guardrails to command execution, including an executable allowlist, path-traversal rejection, 30-second timeouts, and output truncation to protect against prompt injection or malicious tool calls}
+  \resumeItem{Added persistent user memory loaded into the system prompt and runtime workspace switching through \textbf{TUI} tools}
 \resumeItemListEnd
 \resumeProjectHeading{\href{https://github.com/samnne/ssi}{\textbf{Simple Shell Interpreter - Operating Systems Course}} $|$ \emph{C}}{}
 \resumeItemListStart

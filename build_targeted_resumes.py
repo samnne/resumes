@@ -22,7 +22,7 @@ for line in project_blocks.splitlines():
 
 def tex(text):
     return (text.replace('&', r'\&').replace('%', r'\%')
-            .replace('_', r'\_').replace('<', r'$<$'))
+            .replace('_', r'\_').replace('<', r'<'))
 
 def bullets(items):
     return '\\resumeItemListStart\n' + ''.join(
@@ -49,7 +49,7 @@ work = {
 projects = {
     'MarketQuad': [
         'Launched a \\textbf{Next.js} marketplace serving 20+ UVic students; implemented \\textbf{Supabase} authentication and \\textbf{PostgreSQL} row-level security with @uvic.ca email restrictions.',
-        'Load-tested the \\textbf{Next.js} \\textbf{API} with \\textbf{Locust}, sustaining \textbf{p95} $<$ \textbf{500 ms} at 1500+ requests/second.',
+        'Load-tested the \\textbf{Next.js} \\textbf{API} with \\textbf{Locust}, sustaining \\textbf{p95} $<$ \\textbf{500 ms} at 1500+ requests/second.',
         'Added \\textbf{Socket.io} messaging and \\textbf{Cloudinary} CDN delivery; image prefetching reduced listing load times by 10%.',
     ],
     'Morph': [
